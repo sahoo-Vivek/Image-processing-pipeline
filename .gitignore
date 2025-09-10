@@ -1,0 +1,12 @@
+# Ignore raw and processed data
+02.Raw/
+03.Processed/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore system files
+.DS_Store
+Thumbs.db
